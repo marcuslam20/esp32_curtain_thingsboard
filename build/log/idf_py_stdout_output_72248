@@ -1,0 +1,662 @@
+Command: /home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/vietlam/Desktop/projects/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/esp32_thingsboard_demo.elf /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader/bootloader.elf -m '/home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/vietlam/Desktop/projects/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0' '-b' '115200'
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRIBED)
+t: (MQTT_EVENT_SUBSCRI46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET),boot:0x13 (S0x1 (POWERON_RESET)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-587-g4a53c4e651 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  1 2025 15:26:04[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f8ach (129196) map[0m
+[0;32mI (136) esp_image: segment 1: paddr=0002f8d4 vaddr=3ffb0000 size=00744h (  1860) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a5f9ch (679836) map[0m
+[0;32mI (382) esp_image: segment 3: paddr=000d5fc4 vaddr=3ffb0744 size=03a30h ( 14896) load[0m
+[0;32mI (388) esp_image: segment 4: paddr=000d99fc vaddr=40080000 size=1564ch ( 87628) load[0m
+[0;32mI (424) esp_image: segment 5: paddr=000ef050 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (435) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (435) boot: Disabling RNG early entropy source...[0m
+[0;32mI (445) cpu_start: Multicore app[0m
+[0;32mI (453) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (454) cpu_start: Pro cpu start user code[0m
+[0;32mI (454) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (455) app_init: Application information:[0m
+[0;32mI (459) app_init: Project name:     esp32_thingsboard_demo[0m
+[0;32mI (464) app_init: App version:      1[0m
+[0;32mI (468) app_init: Compile time:     Dec  1 2025 15:26:16[0m
+[0;32mI (473) app_init: ELF file SHA256:  68515f907...[0m
+[0;32mI (477) app_init: ESP-IDF:          v6.1-dev-587-g4a53c4e651[0m
+[0;32mI (483) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (486) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (490) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (495) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (501) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (506) heap_init: At 3FFB8F58 len 000270A8 (156 KiB): DRAM[0m
+[0;32mI (511) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (516) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (522) heap_init: At 4009564C len 0000A9B4 (42 KiB): IRAM[0m
+[0;32mI (529) spi_flash: detected chip: generic[0m
+[0;32mI (531) spi_flash: flash io: dio[0m
+[0;33mW (534) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (548) main_task: Started on CPU0[0m
+[0;32mI (558) main_task: Calling app_main()[0m
+[0;32mI (558) MAIN_APP: LED da duoc khoi tao tren GPIO 2[0m
+[0;32mI (608) wifi:wifi driver task: 3ffc3370, prio:23, stack:6656, core=0[0m
+[0;32mI (618) wifi:wifi firmware version: 1e4b53f[0m
+[0;32mI (628) wifi:wifi certification version: v7.0[0m
+[0;32mI (628) wifi:config NVS flash: enabled[0m
+[0;32mI (628) wifi:config nano formatting: disabled[0m
+[0;32mI (628) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (628) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (638) wifi:Init management short buffer num: 32[0m
+[0;32mI (638) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (648) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (648) wifi:Init static rx buffer num: 10[0m
+[0;32mI (648) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (658) wifi_init: rx ba win: 6[0m
+[0;32mI (658) wifi_init: accept mbox: 6[0m
+[0;32mI (658) wifi_init: tcpip mbox: 32[0m
+[0;32mI (668) wifi_init: udp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp mbox: 6[0m
+[0;32mI (668) wifi_init: tcp tx win: 5760[0m
+[0;32mI (678) wifi_init: tcp rx win: 5760[0m
+[0;32mI (678) wifi_init: tcp mss: 1440[0m
+[0;32mI (678) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (688) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (688) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (778) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (798) wifi:mode : sta (14:33:5c:6d:40:b0)[0m
+[0;32mI (798) wifi:enable tsf[0m
+[0;32mI (798) MAIN_APP: Dang cho Wi-Fi ket noi va lay IP...[0m
+[0;32mI (818) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (818) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (818) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (828) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (838) wifi:connected with Osprey Technology 2 2.4G, aid = 6, channel 1, BW20, bssid = cc:d1:83:b5:b1:c0[0m
+[0;32mI (838) wifi:security: WPA2-PSK, phy: bgn, rssi: -44[0m
+[0;32mI (848) wifi:pm start, type: 1[0m
+
+[0;32mI (848) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (908) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2028) MAIN_APP: Da nhan IP: 192.168.1.117[0m
+[0;32mI (2028) esp_netif_handlers: sta ip: 192.168.1.117, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2028) MAIN_APP: Wi-Fi da ket noi thanh cong![0m
+[0;32mI (2028) CMT2300A: RF init start [0m
+
+[0;32mI (2038) CMT2300A: RF_Init[0m
+[0;32mI (2068) CMT2300A: CRC CMT: 001771[0m
+
+[0;32mI (2068) CMT2300A: RF init done![0m
+
+[0;32mI (2068) CMT2300A: CMT2300A had been found![0m
+
+[0;32mI (2068) CMT2300A: MAC gateway đã lưu: [0m
+[0;32mI (2068) CMT2300A: 14 [0m
+[0;32mI (2068) CMT2300A: 33 [0m
+[0;32mI (2078) CMT2300A: 5C [0m
+[0;32mI (2078) CMT2300A: 6D [0m
+[0;32mI (2078) CMT2300A: 40 [0m
+[0;32mI (2078) CMT2300A: B0 [0m
+[0;32mI (2078) CMT2300A: [0m
+
+[0;32mI (2088) CMT2300A: MAC curtain đã lưu: [0m
+[0;32mI (2088) CMT2300A: 33 [0m
+[0;32mI (2088) CMT2300A: 38 [0m
+[0;32mI (2088) CMT2300A: 38 [0m
+[0;32mI (2098) CMT2300A: 0B [0m
+[0;32mI (2098) CMT2300A: 3F [0m
+[0;32mI (2098) CMT2300A: 49 [0m
+[0;32mI (2098) CMT2300A: [0m
+
+[0;32mI (2108) MAIN_APP: Dang co gang ket noi ThingsBoard...[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_BEFORE_CONNECT)
+[0;32mI (2118) MAIN_APP: Ket noi ThingsBoard thanh cong![0m
+[0;32mI (2118) wifi:<ba-add>idx:0 (ifx:0, cc:d1:83:b5:b1:c0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (2128) MAIN_APP: Server-side RPC handlers registered successfully.[0m
+[0;32mI (2168) wifi:<ba-add>idx:1 (ifx:0, cc:d1:83:b5:b1:c0), tid:7, ssn:2, winSize:64[0m
+[0;32mI (2228) MAIN_APP: Dang co gang ket noi ThingsBoard...[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_CONNECTED)
+[TB] Updated configuration after inital connection with response: (ESP_OK)
+[0;32mI (2638) mqtt_client: Client force reconnect requested[0m
+[TB] Connecting to server failed
+[1;31mE (2648) MAIN_APP: Ket noi ThingsBoard that bai. Thu lai sau...[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_SUBSCRIBED)
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.10000038,"humidity":61})
+[0;32mI (12148) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.10, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.20000076,"humidity":60})
+[0;32mI (22248) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.30000114,"humidity":61})
+[0;32mI (32348) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.30, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.40000153,"humidity":62})
+[0;32mI (42458) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.40, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.50000191,"humidity":61})
+[0;32mI (52558) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.50, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.60000229,"humidity":60})
+[0;32mI (62658) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.60, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.70000267,"humidity":60})
+[0;32mI (72758) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.70, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.80000305,"humidity":59})
+[0;32mI (82858) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.80, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.90000343,"humidity":60})
+[0;32mI (92958) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.90, Hum=60[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/148)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (98328) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (98328) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/148) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.00000381,"humidity":60})
+[0;32mI (103058) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.00, Hum=60[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/149)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (108558) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (108568) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/149) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.1000042,"humidity":59})
+[0;32mI (113088) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.20000458,"humidity":60})
+[0;32mI (123188) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.30000496,"humidity":59})
+[0;32mI (133288) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.30, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.40000534,"humidity":60})
+[0;32mI (143388) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.40, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.50000572,"humidity":59})
+[0;32mI (153488) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.50, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.6000061,"humidity":60})
+[0;32mI (163598) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.60, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.70000648,"humidity":59})
+[0;32mI (173698) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.70, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.80000687,"humidity":58})
+[0;32mI (183808) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.80, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.90000725,"humidity":59})
+[0;32mI (193908) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.90, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.00000763,"humidity":60})
+[0;32mI (204008) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.00, Hum=60[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/150)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (207268) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (207278) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/150) with data ({"success":true,"state":"on"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/151)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (211678) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (211678) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/151) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.10000801,"humidity":60})
+[0;32mI (214108) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.10, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.20000839,"humidity":61})
+[0;32mI (224208) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.20, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.30000877,"humidity":62})
+[0;32mI (234308) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.30, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.40000916,"humidity":63})
+[0;32mI (244408) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.40, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.50000954,"humidity":63})
+[0;32mI (254508) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.50, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.60000992,"humidity":63})
+[0;32mI (264608) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.60, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.7000103,"humidity":62})
+[0;32mI (274708) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.70, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.80001068,"humidity":61})
+[0;32mI (284808) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.80, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.90001106,"humidity":60})
+[0;32mI (294908) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.90, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.00001144,"humidity":60})
+[0;32mI (305018) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.00, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.10001183,"humidity":59})
+[0;32mI (315118) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.20001221,"humidity":60})
+[0;32mI (325218) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.30001259,"humidity":60})
+[0;32mI (335328) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.30, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.40001297,"humidity":59})
+[0;32mI (345428) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.40, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.50001335,"humidity":58})
+[0;32mI (355528) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.50, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.60001373,"humidity":59})
+[0;32mI (365628) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.60, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.70001411,"humidity":60})
+[0;32mI (375728) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.70, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.8000145,"humidity":61})
+[0;32mI (385828) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.80, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.90001488,"humidity":61})
+[0;32mI (395928) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.90, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.00001526,"humidity":62})
+[0;32mI (406028) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.00, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.10001564,"humidity":61})
+[0;32mI (416128) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.10, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.20001602,"humidity":60})
+[0;32mI (426228) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.3000164,"humidity":59})
+[0;32mI (436328) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.30, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.40001678,"humidity":58})
+[0;32mI (446428) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.40, Hum=58[0m

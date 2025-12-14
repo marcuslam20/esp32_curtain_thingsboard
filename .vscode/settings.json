@@ -1,0 +1,7 @@
+{
+    "idf.pythonInstallPath": "/home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python",
+    "files.associations": {
+        "thingsboard.h": "c",
+        "cstdlib": "cpp"
+    }
+}

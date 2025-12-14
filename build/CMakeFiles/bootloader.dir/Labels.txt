@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/CMakeFiles/bootloader
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/CMakeFiles/bootloader.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/CMakeFiles/bootloader-complete.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

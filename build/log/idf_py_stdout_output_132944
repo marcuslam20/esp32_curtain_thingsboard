@@ -1,0 +1,858 @@
+Command: /home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/vietlam/Desktop/projects/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/esp32_thingsboard_demo.elf /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader/bootloader.elf -m '/home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/vietlam/Desktop/projects/esp-idf/tools/idf.py' '-p' '/dev/ttyUSB0' '-b' '115200'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-587-g4a53c4e651 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec  1 2025 15:26:04[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f9ach (129452) map[0m
+[0;32mI (136) esp_image: segment 1: paddr=0002f9d4 vaddr=3ffb0000 size=00644h (  1604) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=a66dch (681692) map[0m
+[0;32mI (382) esp_image: segment 3: paddr=000d6704 vaddr=3ffb0644 size=03b40h ( 15168) load[0m
+[0;32mI (389) esp_image: segment 4: paddr=000da24c vaddr=40080000 size=1564ch ( 87628) load[0m
+[0;32mI (424) esp_image: segment 5: paddr=000ef8a0 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (435) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (436) boot: Disabling RNG early entropy source...[0m
+[0;32mI (446) cpu_start: Multicore app[0m
+[0;32mI (454) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (454) cpu_start: Pro cpu start user code[0m
+[0;32mI (454) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (456) app_init: Application information:[0m
+[0;32mI (460) app_init: Project name:     esp32_thingsboard_demo[0m
+[0;32mI (465) app_init: App version:      1[0m
+[0;32mI (469) app_init: Compile time:     Dec  1 2025 15:26:16[0m
+[0;32mI (474) app_init: ELF file SHA256:  c08d158f6...[0m
+[0;32mI (478) app_init: ESP-IDF:          v6.1-dev-587-g4a53c4e651[0m
+[0;32mI (483) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (487) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (491) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (495) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (502) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (507) heap_init: At 3FFB9008 len 00026FF8 (155 KiB): DRAM[0m
+[0;32mI (512) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (517) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (523) heap_init: At 4009564C len 0000A9B4 (42 KiB): IRAM[0m
+[0;32mI (530) spi_flash: detected chip: generic[0m
+[0;32mI (532) spi_flash: flash io: dio[0m
+[0;33mW (535) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (549) main_task: Started on CPU0[0m
+[0;32mI (559) main_task: Calling app_main()[0m
+[0;32mI (559) MAIN_APP: LED da duoc khoi tao tren GPIO 2[0m
+[0;32mI (609) wifi:wifi driver task: 3ffc3420, prio:23, stack:6656, core=0[0m
+[0;32mI (619) wifi:wifi firmware version: 1e4b53f[0m
+[0;32mI (629) wifi:wifi certification version: v7.0[0m
+[0;32mI (629) wifi:config NVS flash: enabled[0m
+[0;32mI (629) wifi:config nano formatting: disabled[0m
+[0;32mI (629) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (629) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (639) wifi:Init management short buffer num: 32[0m
+[0;32mI (639) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (649) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (649) wifi:Init static rx buffer num: 10[0m
+[0;32mI (659) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (659) wifi_init: rx ba win: 6[0m
+[0;32mI (659) wifi_init: accept mbox: 6[0m
+[0;32mI (659) wifi_init: tcpip mbox: 32[0m
+[0;32mI (669) wifi_init: udp mbox: 6[0m
+[0;32mI (669) wifi_init: tcp mbox: 6[0m
+[0;32mI (669) wifi_init: tcp tx win: 5760[0m
+[0;32mI (679) wifi_init: tcp rx win: 5760[0m
+[0;32mI (679) wifi_init: tcp mss: 1440[0m
+[0;32mI (679) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (689) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (689) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (779) wifi:mode : sta (14:33:5c:6d:40:b0)[0m
+[0;32mI (779) wifi:enable tsf[0m
+[0;32mI (789) MAIN_APP: Dang cho Wi-Fi ket noi va lay IP...[0m
+[0;32mI (829) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (839) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (839) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (839) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (859) wifi:connected with Osprey Technology 2 2.4G, aid = 7, channel 1, BW20, bssid = cc:d1:83:b5:b1:c0[0m
+[0;32mI (859) wifi:security: WPA2-PSK, phy: bgn, rssi: -40[0m
+[0;32mI (859) wifi:pm start, type: 1[0m
+
+[0;32mI (859) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (929) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2079) MAIN_APP: Da nhan IP: 192.168.1.116[0m
+[0;32mI (2079) esp_netif_handlers: sta ip: 192.168.1.116, mask: 255.255.255.0, gw: 192.168.1.1[0m
+[0;32mI (2079) MAIN_APP: Wi-Fi da ket noi thanh cong![0m
+[0;32mI (2079) CMT2300A: RF init start [0m
+
+[0;32mI (2079) CMT2300A: RF_Init[0m
+[0;32mI (2119) CMT2300A: CRC CMT: 001771[0m
+
+[0;32mI (2119) CMT2300A: RF init done![0m
+
+[0;32mI (2119) CMT2300A: CMT2300A had been found![0m
+
+[0;32mI (2119) CMT2300A: MAC gateway đã lưu: [0m
+[0;32mI (2119) CMT2300A: 14 [0m
+[0;32mI (2119) CMT2300A: 33 [0m
+[0;32mI (2119) CMT2300A: 5C [0m
+[0;32mI (2129) CMT2300A: 6D [0m
+[0;32mI (2129) CMT2300A: 40 [0m
+[0;32mI (2129) CMT2300A: B0 [0m
+[0;32mI (2129) CMT2300A: [0m
+
+[0;32mI (2139) CMT2300A: MAC curtain đã lưu: [0m
+[0;32mI (2139) CMT2300A: 33 [0m
+[0;32mI (2139) CMT2300A: 38 [0m
+[0;32mI (2139) CMT2300A: 38 [0m
+[0;32mI (2139) CMT2300A: 0B [0m
+[0;32mI (2149) CMT2300A: 3F [0m
+[0;32mI (2149) CMT2300A: 49 [0m
+[0;32mI (2149) CMT2300A: [0m
+
+[0;32mI (2149) CMT2300A: Yêu cầu curtain ghép gateway[0m
+
+[0;32mI (2309) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (2309) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (2309) MAIN_APP: Dang co gang ket noi ThingsBoard...[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_BEFORE_CONNECT)
+[0;32mI (2319) MAIN_APP: Ket noi ThingsBoard thanh cong![0m
+[0;32mI (2319) wifi:<ba-add>idx:0 (ifx:0, cc:d1:83:b5:b1:c0), tid:0, ssn:2, winSize:64[0m
+[0;32mI (2329) MAIN_APP: Server-side RPC handlers registered successfully.[0m
+[0;32mI (2429) MAIN_APP: Dang co gang ket noi ThingsBoard...[0m
+[0;32mI (2779) wifi:<ba-add>idx:1 (ifx:0, cc:d1:83:b5:b1:c0), tid:7, ssn:2, winSize:64[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_CONNECTED)
+[TB] Updated configuration after inital connection with response: (ESP_OK)
+[0;32mI (3269) mqtt_client: Client force reconnect requested[0m
+[TB] Connecting to server failed
+[1;31mE (3269) MAIN_APP: Ket noi ThingsBoard that bai. Thu lai sau...[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_SUBSCRIBED)
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.10000038,"humidity":61})
+[0;32mI (12369) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.10, Hum=61[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/93)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (21739) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (21749) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (21899) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (21899) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (21899) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (21899) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/93) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.20000076,"humidity":60})
+[0;32mI (22379) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.20, Hum=60[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/94)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (31879) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (31889) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (32039) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (32039) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (32039) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (32039) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/94) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.30000114,"humidity":61})
+[0;32mI (32459) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.30, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.40000153,"humidity":62})
+[0;32mI (42559) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.40, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.50000191,"humidity":61})
+[0;32mI (52659) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.50, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.60000229,"humidity":60})
+[0;32mI (62759) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.60, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.70000267,"humidity":60})
+[0;32mI (72859) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.70, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.80000305,"humidity":59})
+[0;32mI (82959) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.80, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":25.90000343,"humidity":60})
+[0;32mI (93059) MAIN_APP: Da gui Telemetry thanh cong: Temp=25.90, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.00000381,"humidity":60})
+[0;32mI (103159) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.00, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.1000042,"humidity":59})
+[0;32mI (113259) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.20000458,"humidity":60})
+[0;32mI (123359) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.30000496,"humidity":59})
+[0;32mI (133459) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.30, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.40000534,"humidity":60})
+[0;32mI (143559) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.40, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.50000572,"humidity":59})
+[0;32mI (153659) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.50, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.6000061,"humidity":60})
+[0;32mI (163759) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.60, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.70000648,"humidity":59})
+[0;32mI (173859) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.70, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.80000687,"humidity":58})
+[0;32mI (183959) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.80, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":26.90000725,"humidity":59})
+[0;32mI (194059) MAIN_APP: Da gui Telemetry thanh cong: Temp=26.90, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.00000763,"humidity":60})
+[0;32mI (204169) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.00, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.10000801,"humidity":60})
+[0;32mI (214269) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.10, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.20000839,"humidity":61})
+[0;32mI (224369) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.20, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.30000877,"humidity":62})
+[0;32mI (234479) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.30, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.40000916,"humidity":63})
+[0;32mI (244579) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.40, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.50000954,"humidity":63})
+[0;32mI (254679) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.50, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.60000992,"humidity":63})
+[0;32mI (264779) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.60, Hum=63[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.7000103,"humidity":62})
+[0;32mI (274879) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.70, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.80001068,"humidity":61})
+[0;32mI (284979) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.80, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":27.90001106,"humidity":60})
+[0;32mI (295079) MAIN_APP: Da gui Telemetry thanh cong: Temp=27.90, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.00001144,"humidity":60})
+[0;32mI (305179) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.00, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.10001183,"humidity":59})
+[0;32mI (315279) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.20001221,"humidity":60})
+[0;32mI (325379) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.30001259,"humidity":60})
+[0;32mI (335479) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.30, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.40001297,"humidity":59})
+[0;32mI (345579) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.40, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.50001335,"humidity":58})
+[0;32mI (355679) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.50, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.60001373,"humidity":59})
+[0;32mI (365779) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.60, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.70001411,"humidity":60})
+[0;32mI (375889) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.70, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.8000145,"humidity":61})
+[0;32mI (385989) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.80, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":28.90001488,"humidity":61})
+[0;32mI (396089) MAIN_APP: Da gui Telemetry thanh cong: Temp=28.90, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.00001526,"humidity":62})
+[0;32mI (406189) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.00, Hum=62[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.10001564,"humidity":61})
+[0;32mI (416289) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.10, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.20001602,"humidity":60})
+[0;32mI (426389) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.3000164,"humidity":59})
+[0;32mI (436489) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.30, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.40001678,"humidity":58})
+[0;32mI (446589) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.40, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.50001717,"humidity":58})
+[0;32mI (456689) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.50, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.60001755,"humidity":57})
+[0;32mI (466789) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.60, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.70001793,"humidity":56})
+[0;32mI (476899) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.70, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.80001831,"humidity":56})
+[0;32mI (486999) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.80, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":29.90001869,"humidity":56})
+[0;32mI (497099) MAIN_APP: Da gui Telemetry thanh cong: Temp=29.90, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.00001907,"humidity":55})
+[0;32mI (507199) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.00, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.10001945,"humidity":56})
+[0;32mI (517309) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.10, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.20001984,"humidity":55})
+[0;32mI (527409) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.20, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.30002022,"humidity":54})
+[0;32mI (537509) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.30, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.4000206,"humidity":54})
+[0;32mI (547619) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.50002098,"humidity":53})
+[0;32mI (557719) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.50, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.60002136,"humidity":52})
+[0;32mI (567819) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.60, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.70002174,"humidity":51})
+[0;32mI (577919) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.70, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.80002213,"humidity":52})
+[0;32mI (588019) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.80, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":30.90002251,"humidity":51})
+[0;32mI (598119) MAIN_APP: Da gui Telemetry thanh cong: Temp=30.90, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.00002289,"humidity":51})
+[0;32mI (608219) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.00, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.10002327,"humidity":50})
+[0;32mI (618319) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.10, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.20002365,"humidity":50})
+[0;32mI (628419) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.20, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.30002403,"humidity":51})
+[0;32mI (638519) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.30, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.40002441,"humidity":52})
+[0;32mI (648619) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.40, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.5000248,"humidity":52})
+[0;32mI (658719) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.50, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.60002518,"humidity":53})
+[0;32mI (668819) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.60, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.70002556,"humidity":53})
+[0;32mI (678919) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.70, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.80002594,"humidity":54})
+[0;32mI (689019) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.80, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":31.90002632,"humidity":54})
+[0;32mI (699119) MAIN_APP: Da gui Telemetry thanh cong: Temp=31.90, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.0000267,"humidity":55})
+[0;32mI (709219) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.00, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.10002518,"humidity":56})
+[0;32mI (719319) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.10, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.20002365,"humidity":55})
+[0;32mI (729419) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.20, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.30002213,"humidity":54})
+[0;32mI (739519) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.30, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.4000206,"humidity":55})
+[0;32mI (749619) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.40, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.50001907,"humidity":54})
+[0;32mI (759719) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.50, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.60001755,"humidity":54})
+[0;32mI (769829) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.60, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.70001602,"humidity":55})
+[0;32mI (779929) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.70, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.8000145,"humidity":56})
+[0;32mI (790029) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.80, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":32.90001297,"humidity":55})
+[0;32mI (800139) MAIN_APP: Da gui Telemetry thanh cong: Temp=32.90, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.00001144,"humidity":54})
+[0;32mI (810239) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.00, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.10000992,"humidity":55})
+[0;32mI (820339) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.10, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.20000839,"humidity":56})
+[0;32mI (830439) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.20, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.30000687,"humidity":55})
+[0;32mI (840539) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.30, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.40000534,"humidity":54})
+[0;32mI (850639) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.50000381,"humidity":54})
+[0;32mI (860739) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.50, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.60000229,"humidity":55})
+[0;32mI (870839) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.60, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.70000076,"humidity":56})
+[0;32mI (880939) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.70, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.79999924,"humidity":57})
+[0;32mI (891039) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.80, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.89999771,"humidity":57})
+[0;32mI (901139) MAIN_APP: Da gui Telemetry thanh cong: Temp=33.90, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":33.99999619,"humidity":58})
+[0;32mI (911249) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.00, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.09999466,"humidity":59})
+[0;32mI (921349) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.19999313,"humidity":58})
+[0;32mI (931449) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.20, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.29999161,"humidity":58})
+[0;32mI (941559) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.30, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.39999008,"humidity":58})
+[0;32mI (951659) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.40, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.49998856,"humidity":57})
+[0;32mI (961759) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.50, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.59998703,"humidity":57})
+[0;32mI (971869) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.60, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.6999855,"humidity":57})
+[0;32mI (981969) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.70, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.79998398,"humidity":57})
+[0;32mI (992069) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.80, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.89998245,"humidity":58})
+[0;32mI (1002179) MAIN_APP: Da gui Telemetry thanh cong: Temp=34.90, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":34.99998093,"humidity":59})
+[0;32mI (1012279) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.00, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.0999794,"humidity":58})
+[0;32mI (1022379) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.10, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.19997787,"humidity":58})
+[0;32mI (1032489) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.20, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.29997635,"humidity":59})
+[0;32mI (1042589) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.30, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.39997482,"humidity":60})
+[0;32mI (1052689) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.40, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.4999733,"humidity":60})
+[0;32mI (1062799) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.50, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.59997177,"humidity":59})
+[0;32mI (1072899) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.60, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.69997025,"humidity":60})
+[0;32mI (1082999) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.70, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.79996872,"humidity":61})
+[0;32mI (1093099) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.80, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.89996719,"humidity":61})
+[0;32mI (1103199) MAIN_APP: Da gui Telemetry thanh cong: Temp=35.90, Hum=61[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":35.99996567,"humidity":60})
+[0;32mI (1113299) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.00, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.09996414,"humidity":59})
+[0;32mI (1123399) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.10, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.19996262,"humidity":60})
+[0;32mI (1133499) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.20, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.29996109,"humidity":60})
+[0;32mI (1143599) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.30, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.39995956,"humidity":60})
+[0;32mI (1153699) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.40, Hum=60[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.49995804,"humidity":59})
+[0;32mI (1163799) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.50, Hum=59[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.59995651,"humidity":58})
+[0;32mI (1173899) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.60, Hum=58[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.69995499,"humidity":57})
+[0;32mI (1183999) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.70, Hum=57[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.79995346,"humidity":56})
+[0;32mI (1194099) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.80, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.89995193,"humidity":55})
+[0;32mI (1204209) MAIN_APP: Da gui Telemetry thanh cong: Temp=36.90, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":36.99995041,"humidity":54})
+[0;32mI (1214309) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.00, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.09994888,"humidity":53})
+[0;32mI (1224409) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.10, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.19994736,"humidity":53})
+[0;32mI (1234509) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.20, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.29994583,"humidity":52})
+[0;32mI (1244609) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.30, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.39994431,"humidity":53})
+[0;32mI (1254709) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.40, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.49994278,"humidity":52})
+[0;32mI (1264809) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.50, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.59994125,"humidity":51})
+[0;32mI (1274909) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.60, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.69993973,"humidity":52})
+[0;32mI (1285009) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.70, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.7999382,"humidity":53})
+[0;32mI (1295109) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.80, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.89993668,"humidity":53})
+[0;32mI (1305209) MAIN_APP: Da gui Telemetry thanh cong: Temp=37.90, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":37.99993515,"humidity":54})
+[0;32mI (1315319) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.00, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.09993362,"humidity":54})
+[0;32mI (1325419) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.10, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.1999321,"humidity":55})
+[0;32mI (1335519) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.20, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.29993057,"humidity":55})
+[0;32mI (1345529) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.30, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.39992905,"humidity":54})
+[0;32mI (1355629) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.49992752,"humidity":55})
+[0;32mI (1365729) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.50, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.59992599,"humidity":54})
+[0;32mI (1375839) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.60, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.69992447,"humidity":54})
+[0;32mI (1385939) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.70, Hum=54[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (40) bytes of data from server over topic (v1/devices/me/rpc/request/95)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1387159) MAIN_APP: RPC DEBUG: Raw Params: null[0m
+[0;32mI (1387159) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1387309) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1387309) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1387309) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (1387309) MAIN_APP: RPC 'setRelayState' received state: 'UNKNOWN_FORMAT_FAILED'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/95) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.79992294,"humidity":54})
+[0;32mI (1395989) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.80, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.89992142,"humidity":53})
+[0;32mI (1406089) MAIN_APP: Da gui Telemetry thanh cong: Temp=38.90, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":38.99991989,"humidity":54})
+[0;32mI (1416189) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.00, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.09991837,"humidity":53})
+[0;32mI (1426289) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.10, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.19991684,"humidity":52})
+[0;32mI (1436389) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.20, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.29991531,"humidity":52})
+[0;32mI (1446499) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.30, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.39991379,"humidity":53})
+[0;32mI (1456599) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.40, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.49991226,"humidity":53})
+[0;32mI (1466699) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.50, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.59991074,"humidity":52})
+[0;32mI (1476799) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.60, Hum=52[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (35) bytes of data from server over topic (v1/devices/me/rpc/request/96)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (getState)
+[0;32mI (1481059) MAIN_APP: RPC 'getState' da duoc goi. Trang thai hien tai: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/96) with data ({"state":false})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.69990921,"humidity":51})
+[0;32mI (1486899) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.70, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.79990768,"humidity":50})
+[0;32mI (1496999) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.80, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.89990616,"humidity":51})
+[0;32mI (1507099) MAIN_APP: Da gui Telemetry thanh cong: Temp=39.90, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":39.99990463,"humidity":52})
+[0;32mI (1517199) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.00, Hum=52[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (35) bytes of data from server over topic (v1/devices/me/rpc/request/97)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (getState)
+[0;32mI (1517509) MAIN_APP: RPC 'getState' da duoc goi. Trang thai hien tai: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/97) with data ({"state":false})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/98)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1525399) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1525399) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1525549) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1525549) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1525549) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1525549) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/98) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.09990311,"humidity":51})
+[0;32mI (1527249) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.10, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.19990158,"humidity":52})
+[0;32mI (1537349) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.20, Hum=52[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (35) bytes of data from server over topic (v1/devices/me/rpc/request/99)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (getState)
+[0;32mI (1545179) MAIN_APP: RPC 'getState' da duoc goi. Trang thai hien tai: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/99) with data ({"state":false})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.29990005,"humidity":52})
+[0;32mI (1547449) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.30, Hum=52[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/100)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1547819) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1547829) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1547979) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1547979) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1547979) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1547979) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/100) with data ({"success":true,"state":"on"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/101)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1550179) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (1550189) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1550339) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1550339) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1550339) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (1550339) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/101) with data ({"success":true,"state":"off"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/102)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1553039) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1553049) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1553199) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1553199) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1553199) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1553199) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/102) with data ({"success":true,"state":"on"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/103)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1554889) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (1554889) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1555039) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1555039) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1555039) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (1555039) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/103) with data ({"success":true,"state":"off"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/104)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1556019) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1556019) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1556169) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1556169) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1556169) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1556169) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/104) with data ({"success":true,"state":"on"})
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/105)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1557039) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (1557039) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1557189) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1557189) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1557189) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (1557189) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/105) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.39989853,"humidity":52})
+[0;32mI (1557549) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.40, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.499897,"humidity":52})
+[0;32mI (1567649) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.50, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.59989548,"humidity":51})
+[0;32mI (1577749) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.60, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.69989395,"humidity":52})
+[0;32mI (1587849) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.70, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.79989243,"humidity":51})
+[0;32mI (1597949) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.80, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.8998909,"humidity":52})
+[0;32mI (1608049) MAIN_APP: Da gui Telemetry thanh cong: Temp=40.90, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":40.99988937,"humidity":53})
+[0;32mI (1618149) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.00, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.09988785,"humidity":54})
+[0;32mI (1628249) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.10, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.19988632,"humidity":54})
+[0;32mI (1638349) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.20, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.2998848,"humidity":54})
+[0;32mI (1648449) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.30, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.39988327,"humidity":54})
+[0;32mI (1658549) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.49988174,"humidity":54})
+[0;32mI (1668649) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.50, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.59988022,"humidity":54})
+[0;32mI (1678749) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.60, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.69987869,"humidity":53})
+[0;32mI (1688849) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.70, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.79987717,"humidity":52})
+[0;32mI (1698949) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.80, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.89987564,"humidity":51})
+[0;32mI (1709049) MAIN_APP: Da gui Telemetry thanh cong: Temp=41.90, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":41.99987411,"humidity":52})
+[0;32mI (1719149) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.00, Hum=52[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/106)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1728049) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1728049) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1728199) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1728209) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1728209) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1728209) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/106) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.09987259,"humidity":51})
+[0;32mI (1729159) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.10, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.19987106,"humidity":51})
+[0;32mI (1739259) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.20, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.29986954,"humidity":50})
+[0;32mI (1749359) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.30, Hum=50[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/107)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1757329) MAIN_APP: RPC DEBUG: Raw Params: 0[0m
+[0;32mI (1757339) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1757489) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1757489) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1757489) MAIN_APP: Den LED da duoc TAT va Curtain da Stop.[0m
+[0;32mI (1757489) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_OFF'. Result: OFF[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/107) with data ({"success":true,"state":"off"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.39986801,"humidity":49})
+[0;32mI (1759419) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.40, Hum=49[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.49986649,"humidity":50})
+[0;32mI (1769519) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.50, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.59986496,"humidity":51})
+[0;32mI (1779619) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.60, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.69986343,"humidity":50})
+[0;32mI (1789719) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.70, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.79986191,"humidity":51})
+[0;32mI (1799819) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.80, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.89986038,"humidity":52})
+[0;32mI (1809919) MAIN_APP: Da gui Telemetry thanh cong: Temp=42.90, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":42.99985886,"humidity":51})
+[0;32mI (1820019) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.00, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.09985733,"humidity":51})
+[0;32mI (1830119) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.10, Hum=51[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/108)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1835979) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1835989) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1836139) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1836139) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1836139) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1836139) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/108) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.1998558,"humidity":50})
+[0;32mI (1840159) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.20, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.29985428,"humidity":50})
+[0;32mI (1850259) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.30, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.39985275,"humidity":50})
+[0;32mI (1860359) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.40, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.49985123,"humidity":50})
+[0;32mI (1870459) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.50, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.5998497,"humidity":51})
+[0;32mI (1880559) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.60, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.69984818,"humidity":51})
+[0;32mI (1890659) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.70, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.79984665,"humidity":52})
+[0;32mI (1900759) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.80, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.89984512,"humidity":52})
+[0;32mI (1910859) MAIN_APP: Da gui Telemetry thanh cong: Temp=43.90, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":43.9998436,"humidity":51})
+[0;32mI (1920959) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.00, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.09984207,"humidity":52})
+[0;32mI (1931059) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.10, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.19984055,"humidity":51})
+[0;32mI (1941159) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.20, Hum=51[0m
+[TB] Handling received mqtt event: (MQTT_EVENT_DATA)
+[TB] Received (37) bytes of data from server over topic (v1/devices/me/rpc/request/109)
+[TB] Allocated internal JsonDocument for MQTT server response with size (128)
+[TB] Calling subscribed callback for rpc with methodname (setRelayState)
+[0;32mI (1950769) MAIN_APP: RPC DEBUG: Raw Params: 1[0m
+[0;32mI (1950769) CMT2300A: Curtain_Send_Raw_Command: [0m
+[0;32mI (1950929) CMT2300A: RF_STATE_TX_DONE[0m
+
+[0;32mI (1950929) CMT2300A: RF_TX_DONE[0m
+
+[0;32mI (1950929) MAIN_APP: Den LED da duoc BAT va Curtain da Close .[0m
+[0;32mI (1950929) MAIN_APP: RPC 'setRelayState' received state: 'SCALAR_INT_SUCCESS_ON'. Result: ON[0m
+[TB] Sending data to server over topic (v1/devices/me/rpc/response/109) with data ({"success":true,"state":"on"})
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.29983902,"humidity":52})
+[0;32mI (1951249) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.30, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.39983749,"humidity":53})
+[0;32mI (1961349) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.40, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.49983597,"humidity":54})
+[0;32mI (1971449) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.50, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.59983444,"humidity":55})
+[0;32mI (1981549) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.60, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.69983292,"humidity":55})
+[0;32mI (1991649) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.70, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.79983139,"humidity":54})
+[0;32mI (2001749) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.80, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.89982986,"humidity":55})
+[0;32mI (2011849) MAIN_APP: Da gui Telemetry thanh cong: Temp=44.90, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":44.99982834,"humidity":54})
+[0;32mI (2021949) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.00, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.09982681,"humidity":55})
+[0;32mI (2032049) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.10, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.19982529,"humidity":55})
+[0;32mI (2042159) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.20, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.29982376,"humidity":56})
+[0;32mI (2052259) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.30, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.39982224,"humidity":56})
+[0;32mI (2062359) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.40, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.49982071,"humidity":56})
+[0;32mI (2072369) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.50, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.59981918,"humidity":56})
+[0;32mI (2082469) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.60, Hum=56[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.69981766,"humidity":55})
+[0;32mI (2092569) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.70, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.79981613,"humidity":54})
+[0;32mI (2102679) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.80, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.89981461,"humidity":54})
+[0;32mI (2112779) MAIN_APP: Da gui Telemetry thanh cong: Temp=45.90, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":45.99981308,"humidity":53})
+[0;32mI (2122879) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.00, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.09981155,"humidity":54})
+[0;32mI (2132989) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.10, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.19981003,"humidity":53})
+[0;32mI (2143089) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.20, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.2998085,"humidity":53})
+[0;32mI (2153189) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.30, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.39980698,"humidity":54})
+[0;32mI (2163299) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.49980545,"humidity":55})
+[0;32mI (2173399) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.50, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.59980392,"humidity":55})
+[0;32mI (2183499) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.60, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.6998024,"humidity":54})
+[0;32mI (2193599) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.70, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.79980087,"humidity":53})
+[0;32mI (2203699) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.80, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.89979935,"humidity":53})
+[0;32mI (2213799) MAIN_APP: Da gui Telemetry thanh cong: Temp=46.90, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":46.99979782,"humidity":52})
+[0;32mI (2223899) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.00, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.0997963,"humidity":53})
+[0;32mI (2233999) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.10, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.19979477,"humidity":53})
+[0;32mI (2244099) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.20, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.29979324,"humidity":53})
+[0;32mI (2254199) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.30, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.39979172,"humidity":54})
+[0;32mI (2264299) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.40, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.49979019,"humidity":55})
+[0;32mI (2274399) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.50, Hum=55[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.59978867,"humidity":54})
+[0;32mI (2284499) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.60, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.69978714,"humidity":53})
+[0;32mI (2294599) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.70, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.79978561,"humidity":52})
+[0;32mI (2304699) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.80, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.89978409,"humidity":52})
+[0;32mI (2314799) MAIN_APP: Da gui Telemetry thanh cong: Temp=47.90, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":47.99978256,"humidity":52})
+[0;32mI (2324899) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.00, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.09978104,"humidity":51})
+[0;32mI (2334999) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.10, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.19977951,"humidity":52})
+[0;32mI (2345099) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.20, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.29977798,"humidity":51})
+[0;32mI (2355199) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.30, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.39977646,"humidity":52})
+[0;32mI (2365299) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.40, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.49977493,"humidity":51})
+[0;32mI (2375399) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.50, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.59977341,"humidity":50})
+[0;32mI (2385509) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.60, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.69977188,"humidity":50})
+[0;32mI (2395609) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.70, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.79977036,"humidity":49})
+[0;32mI (2405709) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.80, Hum=49[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.89976883,"humidity":48})
+[0;32mI (2415819) MAIN_APP: Da gui Telemetry thanh cong: Temp=48.90, Hum=48[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":48.9997673,"humidity":49})
+[0;32mI (2425919) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.00, Hum=49[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.09976578,"humidity":49})
+[0;32mI (2436019) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.10, Hum=49[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.19976425,"humidity":48})
+[0;32mI (2446119) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.20, Hum=48[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.29976273,"humidity":49})
+[0;32mI (2456219) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.30, Hum=49[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.3997612,"humidity":50})
+[0;32mI (2466319) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.40, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.49975967,"humidity":51})
+[0;32mI (2476419) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.50, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.59975815,"humidity":52})
+[0;32mI (2486519) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.60, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.69975662,"humidity":53})
+[0;32mI (2496619) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.70, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.7997551,"humidity":54})
+[0;32mI (2506719) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.80, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.89975357,"humidity":54})
+[0;32mI (2516819) MAIN_APP: Da gui Telemetry thanh cong: Temp=49.90, Hum=54[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":49.99975204,"humidity":53})
+[0;32mI (2526919) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.00, Hum=53[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.09975052,"humidity":52})
+[0;32mI (2537019) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.10, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.19974899,"humidity":51})
+[0;32mI (2547119) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.20, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.29974747,"humidity":51})
+[0;32mI (2557219) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.30, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.39974594,"humidity":52})
+[0;32mI (2567319) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.40, Hum=52[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.49974442,"humidity":51})
+[0;32mI (2577419) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.50, Hum=51[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.59974289,"humidity":50})
+[0;32mI (2587519) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.60, Hum=50[0m
+[TB] Sending data to server over topic (v1/devices/me/telemetry) with data ({"temperature":50.69974136,"humidity":50})
+[0;32mI (2597619) MAIN_APP: Da gui Telemetry thanh cong: Temp=50.70, Hum=50[0m

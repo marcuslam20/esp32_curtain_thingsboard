@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS 
+        "esp32_thingsboard_demo.cpp"
+        "c_implement.c"
+        "cmt2300a.c"
+        "cmt2300a_hal.c"
+        "cmt_spi3.c"
+        "radio.c"
+        "serviceRF.c"
+        "gpio_defs.c"
+        "typedefs.c"
+    INCLUDE_DIRS 
+        "."
+)

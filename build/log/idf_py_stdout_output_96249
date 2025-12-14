@@ -1,0 +1,22 @@
+Command: ninja all
+[1/13] Performing build step for 'bootloader'
+[1/1] cd /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader && /home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/vietlam/Desktop/projects/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/bootloader/bootloader.bin
+Bootloader binary size 0x66b0 bytes. 0x950 bytes (8%) free.
+[2/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/cmt2300a_hal.c.obj
+[3/13] No install step for 'bootloader'
+[4/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/radio.c.obj
+[5/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/cmt_spi3.c.obj
+[6/13] Completed 'bootloader'
+[7/13] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/serviceRF.c.obj
+[8/13] Building CXX object esp-idf/main/CMakeFiles/__idf_main.dir/esp32_thingsboard_demo.cpp.obj
+[9/13] Linking C static library esp-idf/main/libmain.a
+[10/13] Generating esp-idf/esp_system/ld/sections.ld
+[11/13] Linking CXX executable esp32_thingsboard_demo.elf
+[12/13] Generating binary image from built executable
+esptool v5.1.0
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generated /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/esp32_thingsboard_demo.bin
+[13/13] cd /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build && /home/vietlam/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/vietlam/Desktop/projects/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/partition_table/partition-table.bin /home/vietlam/Desktop/projects/esp32_thingsboard_demo/build/esp32_thingsboard_demo.bin
+esp32_thingsboard_demo.bin binary size 0xdf730 bytes. Smallest app partition is 0x100000 bytes. 0x208d0 bytes (13%) free.
